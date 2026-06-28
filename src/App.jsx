@@ -1,17 +1,21 @@
 import { Routes, Route } from 'react-router-dom'
 import Home from './pages/Home'
+import Header from './components/Header'
 import Logement from './pages/Logement'
 import APropos from './pages/APropos'
 import NotFound from './pages/NotFound'
 
 function App() {
   return (
-    <Routes>
-      <Route path="/" element={<Home />} />
-      <Route path="/logement/:id" element={<Logement />} />
-      <Route path="/apropos" element={<APropos />} />
-      <Route path="*" element={<NotFound />} />
-    </Routes>
+    <>
+      <Header/>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/logement/:id" element={<Logement />} />
+        <Route path="/apropos" element={<APropos />} />
+        <Route path="*" element={<NotFound />} />
+      </Routes>
+    </>
   )
 }
 
