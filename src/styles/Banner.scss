@@ -1,0 +1,28 @@
+.banner {
+  position: relative;
+  height: 223px;
+  border-radius: 25px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url('../assets/image1.jpg');
+  background-size: cover;
+  background-position: center;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+  }
+
+  p {
+    position: relative;
+    z-index: 1;
+    color: white;
+    font-size: 48px;
+    font-weight: 700;
+    font-weight: bold;
+  }
+}

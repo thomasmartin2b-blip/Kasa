@@ -1,0 +1,11 @@
+import '../styles/Banner.scss'
+
+function Banner({ text }) {  
+  return (
+    <div className="banner">
+      <p>{text}</p>  
+    </div>
+  )
+}
+
+export default Banner
