@@ -1,0 +1,41 @@
+.collapse {
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 30px;
+
+    &__header {
+        background-color: #FF6060;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;
+        cursor: pointer;
+
+        h2 {
+            color: white;
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        .arrow {
+            color: white;
+            font-size: 20px;
+            transition: transform 0.3s ease;
+
+            &--open {
+                transform: rotate(180deg);
+            }
+        }
+    }
+
+    &__content {
+        background-color: #f6f6f6;
+        padding: 20px;
+
+        p {
+            font-size: 20px;
+            font-weight: 500;
+            color: black;
+        }
+    }
+}
