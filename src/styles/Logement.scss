@@ -1,0 +1,108 @@
+.logement {
+    &__info {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-top: 25px;
+    }
+
+    &__info-left {
+        h1 {
+            color: #FF6060;
+            font-size: 36px;
+            font-weight: 500;
+        }
+        p {
+            font-size: 18px;
+            margin-top: 10px;
+            color: black;
+        }
+    }
+
+    &__tags {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-top: 25px;
+        min-width: 115px;
+
+        span {
+            background-color: #FF6060;
+            color: white;
+            padding: 5px 20px;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 700;
+        }
+    }
+
+    &__info-right {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 20px;
+
+     .logement__host {
+        p {
+            max-width: 80px;
+            text-align: right;
+            color: #FF6060;
+            font-size: 18px;
+            font-weight: 500;
+        }
+        }
+    }
+
+    &__host {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+
+        img {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+        }
+    }
+
+    &__rating {
+        display: flex;
+        gap: 10px;
+        margin-top: 10px;
+
+            .star--active {
+                color: #FF6060;
+                font-size: 24px;
+            }
+            .star {
+                color: #ccc;
+                font-size: 24px;
+            }
+    }
+
+    &__collapses {
+        display: flex;
+        gap: 80px;
+        margin-top: 25px;
+
+        .collapse {
+            flex: 1;
+            border-radius: 10px;
+        }
+
+        .collapse__header h2 {
+            font-size: 18px;
+        }
+
+        .collapse__header {
+            padding-top: 12px;
+            padding-bottom: 12px;
+            border-radius: 10px 10px 0 0;
+        }   
+        
+        .collapse__content {
+            border-radius: 0 0 10px 10px;
+        }
+    }
+}
+

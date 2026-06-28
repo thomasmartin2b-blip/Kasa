@@ -1,15 +1,52 @@
+import { useParams } from 'react-router-dom'
+import { useEffect } from 'react'
+import logements from '../data/logements.json'
 import Slideshow from '../components/Slideshow'
+import Collapse from '../components/Collapse'
+import '../styles/Logement.scss'
 
 function Logement() {
-  const testPictures = [
-    'https://s3-eu-west-1.amazonaws.com/course.oc-static.com/projects/front-end-kasa-project/accommodation-1-1.jpg',
-    'https://s3-eu-west-1.amazonaws.com/course.oc-static.com/projects/front-end-kasa-project/accommodation-1-2.jpg',
-    'https://s3-eu-west-1.amazonaws.com/course.oc-static.com/projects/front-end-kasa-project/accommodation-1-3.jpg',
-  ]
+  const { id } = useParams()
+  const logement = logements.find((l) => l.id === id)
+
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [])
 
   return (
-    <div>
-      <Slideshow pictures={testPictures} />
+    <div className="logement">
+      <Slideshow pictures={logement.pictures} />
+      
+      <div className="logement__info">
+        <div className="logement__info-left">
+          <h1>{logement.title}</h1>
+          <p>{logement.location}</p>
+          <div className="logement__tags">
+            {logement.tags.map((tag, index) => (
+              <span key={index}>{tag}</span>
+            ))}
+          </div>
+        </div>
+
+        <div className="logement__info-right">
+          <div className="logement__host">
+            <p>{logement.host.name}</p>
+            <img src={logement.host.picture} alt={logement.host.name} />
+          </div>
+          <div className="logement__rating">
+            {[1, 2, 3, 4, 5].map((star) => (
+              <span key={star} className={star <= logement.rating ? 'star--active' : 'star'}>
+                <i className="fa-solid fa-star"></i>
+              </span>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <div className="logement__collapses">
+        <Collapse title="Description" content={logement.description} />
+        <Collapse title="Équipements" content={logement.equipments} />
+      </div>
     </div>
   )
 }

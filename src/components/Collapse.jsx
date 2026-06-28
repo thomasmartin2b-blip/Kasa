@@ -14,8 +14,12 @@ function Collapse({ title, content }) {
       </div>
       {isOpen && (
         <div className="collapse__content">
-          <p>{content}</p>
-        </div>
+          {Array.isArray(content) ? (
+            content.map((item, index) => <p key={index}>{item}</p>)
+          ) : (
+            <p>{content}</p>
+          )}
+      </div>
       )}
     </div>
   )
