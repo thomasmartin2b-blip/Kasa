@@ -1,4 +1,4 @@
-import { useParams } from 'react-router-dom'
+import { useParams, Navigate } from 'react-router-dom'
 import { useEffect } from 'react'
 import logements from '../data/logements.json'
 import Slideshow from '../components/Slideshow'
@@ -7,11 +7,15 @@ import '../styles/Logement.scss'
 
 function Logement() {
   const { id } = useParams()
-  const logement = logements.find((l) => l.id === id)
+  const logement = logements.find((logementItem) => logementItem.id === id)
 
   useEffect(() => {
     window.scrollTo(0, 0)
   }, [])
+
+  if (!logement) {
+    return <Navigate to="/404" />
+  }
 
   return (
     <div className="logement">
