@@ -106,3 +106,51 @@
     }
 }
 
+@media (max-width: 768px) {
+    .logement {
+        &__info {
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        &__info-left {
+            h1 {
+                font-size: 24px;
+            }
+            p {
+                font-size: 14px;
+            }
+        }
+
+        &__info-right {
+            flex-direction: row;
+            align-items: center;
+            width: 100%;
+            justify-content: space-between;
+        }
+
+        &__host {
+            img {
+                width: 40px;
+                height: 40px;
+            }
+        }
+
+        &__tags {
+            margin-top: 15px;
+
+            span {
+                padding: 5px 15px;
+                font-size: 12px;
+            }
+        }
+
+        &__collapses {
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 15px;
+        }
+    }
+}
+
+

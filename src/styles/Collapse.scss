@@ -40,3 +40,25 @@
         }
     }
 }
+
+@media (max-width: 768px) {
+    .collapse {
+        margin-bottom: 15px;
+
+        &__header {
+            padding: 8px 15px;
+
+            h2 {
+                font-size: 16px;
+            }
+        }
+
+        &__content {
+            padding: 15px;
+
+            p {
+                font-size: 14px;
+            }
+        }
+    }
+}

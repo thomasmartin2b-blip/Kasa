@@ -39,3 +39,28 @@
         font-size: 18px;
     }
 }
+
+@media (max-width: 768px) {
+    .slideshow {
+        height: 250px;
+        border-radius: 15px;
+        margin-bottom: 10px;
+
+        &__prev, &__next {
+            font-size: 40px;
+        }
+
+        &__prev {
+            left: 10px;
+        }
+
+        &__next {
+            right: 10px;
+        }
+
+        &__counter {
+            font-size: 14px;
+            bottom: 10px;
+        }
+    }
+}

@@ -5,7 +5,7 @@ function Footer() {
   return (
     <footer>
       <img src={logo} alt="Kasa" />
-      <p>© 2020 Kasa. All rights reserved</p>
+      <p>© 2020 Kasa. All<br className="mobile-break"/> rights reserved</p>
     </footer>
   )
 }

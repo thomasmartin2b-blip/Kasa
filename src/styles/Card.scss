@@ -39,3 +39,9 @@ a {
         );
     }
 }
+
+@media (max-width: 768px) {
+    .card {
+        height: 255px;
+    }
+}

@@ -6,7 +6,7 @@ import '../styles/Home.scss'
 function Home() {
   return (
     <div>
-      <Banner text="Chez vous, partout et ailleurs" opacity={0.6} />
+      <Banner text={<>Chez vous,<br className="mobile-break"/> partout et ailleurs</>} opacity={0.6} />
       <div className="cards-container">
         {logements.map((logement) => (
           <Card

@@ -7,8 +7,8 @@ footer {
     gap: 50px;
     height: 209px;
     margin-top: 45px;
-    margin-left: -100px;
-    margin-right: -100px;
+    width: 100vw;
+    margin-left: calc(-50vw + 50%);
 }
 
     img {
@@ -20,4 +20,36 @@ footer {
         color: white;
         font-size: 24px;
         font-weight: 500;
+        margin-bottom: 10px;
     }
+
+    .mobile-break {
+        display: none;
+    }
+
+@media (max-width: 768px) {
+    footer {
+        justify-content: center;
+        gap: 15px;
+        width: 100vw;
+        margin-left: calc(-50vw + 50%);
+        position: fixed;
+        bottom: 0;
+        left: 0;
+
+        
+        img {
+            width: 122px;
+            height: 39px;
+        }
+
+        p {
+            font-size: 12px;
+            text-align: center;
+        }
+
+        .mobile-break {
+            display: block;
+        }
+    }
+}

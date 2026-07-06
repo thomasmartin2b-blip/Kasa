@@ -1,3 +1,10 @@
 .collapses-container {
     padding: 0 100px;
 }
+
+
+@media (max-width: 768px) {
+    .collapses-container{
+        padding: 0
+    } 
+}
