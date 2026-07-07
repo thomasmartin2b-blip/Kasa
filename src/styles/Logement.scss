@@ -93,64 +93,93 @@
         .collapse__header h2 {
             font-size: 18px;
         }
-
-        .collapse__header {
-            padding-top: 12px;
-            padding-bottom: 12px;
-            border-radius: 10px 10px 0 0;
-        }   
-        
-        .collapse__content {
-            border-radius: 0 0 10px 10px;
-        }
     }
 }
 
 @media (max-width: 768px) {
     .logement {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+
+        h1{
+            font-size: 18px;
+        }
+
+        p {
+            font-size: 14px;
+            margin: 0;
+        }
+
+        &__tags {
+            height: auto;
+            flex-wrap: nowrap;
+            max-width: fit-content;
+            margin-top: 0;
+            
+        }
+
+            span {
+                font-size: 10px;
+            }
+
         &__info {
+            flex-direction: column;
+            margin-top: 0;
+            gap: 15px;
+        }
+
+        &__info-right {
+            align-items: center;
+            flex-direction:row-reverse;
+            justify-content: space-between;
+            width: 100%;
+
+            .logement__host {
+                p {
+                    font-size: 12px;
+                }
+            }
+        }
+
+        &__info-left {
+            display: flex;
             flex-direction: column;
             gap: 15px;
         }
 
-        &__info-left {
-            h1 {
-                font-size: 24px;
-            }
-            p {
-                font-size: 14px;
+        &__rating {
+            justify-content: flex-start;
+            margin: 0;
+            .star--active, .star {
+                font-size: 18px;
             }
         }
 
-        &__info-right {
-            flex-direction: row;
-            align-items: center;
-            width: 100%;
-            justify-content: space-between;
-        }
-
-        &__host {
+         &__host {
             img {
-                width: 40px;
-                height: 40px;
+                width: 32px;
+                height: 32px;
             }
-        }
 
-        &__tags {
-            margin-top: 15px;
-
-            span {
-                padding: 5px 15px;
-                font-size: 12px;
+            p {
+                margin: 0;
             }
         }
 
         &__collapses {
+            display: flex;
             flex-direction: column;
-            gap: 15px;
-            margin-top: 15px;
+            gap: 5px;
+            margin-top: 0;
+
+            .collapse__header h2 {
+                font-size: 13px;
+            }
+            
+            .collapse__content p {
+                font-size: 12px;   
+            }
         }
     }
 }
-
-

@@ -26,4 +26,32 @@
         text-align: center;
         margin-bottom: 80px;
     }
+
+    .mobile-break {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .not-found {
+        gap: 110px;
+        h1 {
+            font-size: 96px;
+            margin-top: 85px;
+        }
+        
+        p {
+            font-size: 18px;
+            text-align: center;
+        }
+
+        .mobile-break {
+            display: block;
+        }
+
+        a {
+            font-size: 14px;
+            width: 100%;
+        }
+    }
 }

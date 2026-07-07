@@ -1,5 +1,5 @@
 import { useParams, Navigate } from 'react-router-dom'
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import logements from '../data/logements.json'
 import Slideshow from '../components/Slideshow'
 import Collapse from '../components/Collapse'
@@ -8,9 +8,16 @@ import '../styles/Logement.scss'
 function Logement() {
   const { id } = useParams()
   const logement = logements.find((logementItem) => logementItem.id === id)
+  const [isMobile, setIsMobile] = useState(window.innerWidth <= 768)
 
   useEffect(() => {
     window.scrollTo(0, 0)
+  }, [])
+
+  useEffect(() => {
+    const handleResize = () => setIsMobile(window.innerWidth <= 768)
+    window.addEventListener('resize', handleResize)
+    return () => window.removeEventListener('resize', handleResize)
   }, [])
 
   if (!logement) {
@@ -27,7 +34,7 @@ function Logement() {
           <p>{logement.location}</p>
           <div className="logement__tags">
             {logement.tags.map((tag, index) => (
-              <span key={index}>{tag}</span>
+              <span key={index}>{isMobile ? tag.split(' ')[0] : tag}</span>
             ))}
           </div>
         </div>
